@@ -9,7 +9,7 @@ function App() {
   const [messages, setMessages] = useState([
     {
       role: "assistant",
-      content: "Hello! I'm your Cosmos Assistant powered by Cosmos. How can I help you today?",
+      content: "Hello! I'm your Cosmos Assistant powered by Mohamed Aqeeb. How can I help you today?",
       id: "welcome",
     },
   ]);
