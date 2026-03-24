@@ -3,7 +3,7 @@ import ReactMarkdown from "react-markdown";
 import { v4 as uuidv4 } from "uuid";
 import "./App.css";
 
-const API_URL = import.meta.env.VITE_API_URL || "http://localhost:3001";
+const API_URL = import.meta.env.VITE_API_URL || "https://cosmos-ai-uqkj.onrender.com";
 
 function App() {
   const [messages, setMessages] = useState([
